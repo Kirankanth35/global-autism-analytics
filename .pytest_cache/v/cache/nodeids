@@ -1,0 +1,4 @@
+[
+  "tests/test_data_files.py::test_cdc_addm_file_exists_and_has_latest_2022",
+  "tests/test_data_files.py::test_no_html_outputs_are_required"
+]

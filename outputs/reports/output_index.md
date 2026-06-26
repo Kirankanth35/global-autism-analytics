@@ -1,0 +1,22 @@
+# Output Index
+
+- `outputs/figures/00_executive_kpi_dashboard.png`
+- `outputs/figures/01_cdc_addm_prevalence_trend.png`
+- `outputs/figures/02_cdc_one_in_x_trend.png`
+- `outputs/figures/03_cdc_cycle_change_percent.png`
+- `outputs/figures/04_cdc_addm_site_range_variability.png`
+- `outputs/figures/05_global_prevalence_by_sex.png`
+- `outputs/figures/06_global_daly_rates_by_age.png`
+- `outputs/figures/07_super_region_daly_range.png`
+- `outputs/figures/08_mssng_genomics_kpi_cards.png`
+- `outputs/figures/09_risk_factor_evidence_map.png`
+- `outputs/figures/10_intervention_planning_matrix.png`
+- `outputs/figures/11_research_questions_roadmap.png`
+- `outputs/figures/12_no_cure_support_guardrail.png`
+- `outputs/figures/13_pipeline_architecture.png`
+- `outputs/figures/14_tableau_style_static_dashboard.png`
+- `outputs/figures/15_source_landscape_matrix.png`
+- `outputs/figures/16_action_priority_matrix.png`
+- `outputs/figures/17_cdc_prevalence_index_2000_equals_100.png`
+- `outputs/maps/01_global_autism_data_nodes_map.png`
+- `outputs/maps/02_us_addm_approximate_site_points_map.png`

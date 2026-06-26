@@ -1,0 +1,11 @@
+metric,value
+first_surveillance_year,2000.0
+latest_surveillance_year,2022.0
+first_prevalence_per_1000,6.7
+latest_prevalence_per_1000,32.2
+absolute_change_per_1000,25.500000000000004
+relative_multiplier_2000_to_2022,4.8059701492537314
+approx_cagr_percent,7.396480326550758
+linear_trend_slope_per_1000_per_year,1.1159090909090905
+linear_model_r_squared,0.9299131136400428
+latest_about_1_in_x_children,31.0
