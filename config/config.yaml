@@ -1,0 +1,20 @@
+project:
+  name: Global Autism Spectrum Disorder Analytics
+  owner: Kiran Kanth Madigani
+  version: 1.0.0
+  language: Python only
+  output_policy: PNG charts, CSV tables, Markdown reports. No HTML files generated.
+
+analysis:
+  baseline_global_year: 2021
+  latest_cdc_surveillance_year: 2022
+  uncertainty_interval: 95
+
+visual_theme:
+  font_family: DejaVu Sans
+  background: "#F7FAFC"
+  primary: "#345995"
+  secondary: "#03CEA4"
+  accent: "#FB4D3D"
+  warning: "#F4B942"
+  dark: "#1F2937"

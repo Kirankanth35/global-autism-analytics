@@ -1,0 +1,13 @@
+surveillance_year,birth_year,number_addm_sites,combined_prevalence_per_1000,site_range_min_per_1000,site_range_max_per_1000,about_1_in_x_children,prevalence_percent,source,source_url
+2000,1992,6,6.7,4.5,9.9,150,0.67,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2002,1994,14,6.6,3.3,10.6,150,0.6599999999999999,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2004,1996,8,8.0,4.6,9.8,125,0.8,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2006,1998,11,9.0,4.2,12.1,110,0.9,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2008,2000,14,11.3,4.8,21.2,88,1.1300000000000001,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2010,2002,11,14.7,5.7,21.9,68,1.47,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2012,2004,11,14.5,8.2,24.6,69,1.45,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2014,2006,11,16.8,13.1,29.3,59,1.6800000000000002,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2016,2008,11,18.5,18.0,19.1,54,1.85,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2018,2010,11,23.0,16.5,38.9,44,2.3,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2020,2012,11,27.6,23.1,44.9,36,2.7600000000000002,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html
+2022,2014,16,32.2,9.7,53.1,31,3.22,"CDC ADDM Network Data and Statistics on Autism Spectrum Disorder, updated May 27 2025",https://www.cdc.gov/autism/data-research/index.html

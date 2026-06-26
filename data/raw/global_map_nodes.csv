@@ -1,0 +1,8 @@
+node,region,longitude,latitude,value,notes
+Global estimate,World,0,0,61.8,"million autistic people estimate, GBD 2021"
+United States ADDM,United States,-98,39,32.2,"per 1,000 8-year-olds in ADDM 2022"
+High-income super-region,High-income countries,-30,50,204.1,"DALYs per 100k, high-income super-region"
+SE Asia/East Asia/Oceania,Asia-Pacific,105,10,126.5,"DALYs per 100k, SE Asia/East Asia/Oceania"
+Europe surveillance emphasis,Europe,10,50,788.3,data node / population-based studies context
+Africa data gap emphasis,Africa,20,0,788.3,WHO notes prevalence in many LMICs is unknown
+Latin America data gap emphasis,Latin America,-60,-15,788.3,data node / surveillance expansion opportunity

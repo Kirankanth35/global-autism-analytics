@@ -1,0 +1,13 @@
+source_name,how_used,url
+WHO Autism Fact Sheet,"Global prevalence, causes, interventions, human rights, vaccine evidence",https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders
+CDC Data and Statistics on ASD,ADDM U.S. prevalence trend 2000-2022 and demographic notes,https://www.cdc.gov/autism/data-research/index.html
+CDC Autism Data Visualization Tool,U.S. prevalence fact and data visualization context,https://www.cdc.gov/autism/data-research/autism-data-visualization-tool.html
+CDC Autism Prevalence Studies Data Table,Global prevalence studies table schema and Socrata source,https://www.cdc.gov/autism/data-research/data-table.html
+CDC Treatment and Intervention for ASD,Treatment categories and support framing,https://www.cdc.gov/autism/treatment/index.html
+NICHD Early Intervention for Autism,Early diagnosis and early intervention evidence summary,https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments/early-intervention
+GBD 2021 / Lancet Psychiatry via PubMed,Global prevalence and burden metrics,https://pubmed.ncbi.nlm.nih.gov/39709974/
+Autism Speaks MSSNG WGS Press Release,Genomics project sample size and 134 ASD-linked genes,https://www.autismspeaks.org/press-release/autism-speaks-mssng-database-provides-data-worlds-largest-autism-whole-genome
+Cleveland Clinic Autism Overview,Clinical overview of autism signs and concepts,https://my.clevelandclinic.org/health/articles/autism
+ABA Centers CDC update article,Secondary explanation of 2025 CDC prevalence update,https://www.abacenters.com/autism-rates-cdc-updates/
+Autism by the Numbers 2025 Annual Report,National/state-level U.S. context and service gaps,https://www.autismspeaks.org/autism-numbers-2025-annual-report
+Tableau Data Visualization Examples,Visual design inspiration only; final outputs are Python PNGs,https://www.tableau.com/visualization/data-visualization-examples
